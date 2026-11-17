@@ -1,0 +1,18 @@
+# Secrets and environment-specific configuration
+.env
+.env.*
+!.env.example
+
+# Private cryptographic material (keep this outside the repository)
+*.pem
+
+# Runtime data
+instance/
+uploads/*
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
